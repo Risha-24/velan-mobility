@@ -97,7 +97,7 @@ function UpiQrBox({ upiId, amount, refCode }) {
         )}
       </svg>
       <div style={{ fontSize: "11px", color: "#57534e", textAlign: "center", wordBreak: "break-all" }}>
-        Scan in GPay / PhonePe / Paytm (Demo) • <b>?{amount}</b>
+        Scan in GPay / PhonePe / Paytm (Demo) ï¿½ <b>?{amount}</b>
         <div>Merchant UPI: <b>{upiId || "velan.mobility@okaxis"}</b></div>
       </div>
     </div>
@@ -249,8 +249,8 @@ export default function App() {
       payMode === "UPI"
         ? `UPI QR (${upiId.trim()})`
         : payMode === "Card"
-        ? `Card •••• ${last4}`
-        : "VÉLAN Wallet";
+        ? `Card ï¿½ï¿½ï¿½ï¿½ ${last4}`
+        : "Vï¿½LAN Wallet";
     const paymentRef = `VELAN-PAY-${Math.floor(100000 + Math.random() * 900000)}`;
 
     const res = await fetch(`${API}/bookings`, {
@@ -373,7 +373,7 @@ export default function App() {
     const all = [...adminReminders, ...userReminders];
     for (const r of all) {
       if (!notifiedIds.includes(r.id)) {
-        new Notification("VÉLAN MOBILITY Reminder", { body: r.text });
+        new Notification("Vï¿½LAN MOBILITY Reminder", { body: r.text });
         setNotifiedIds((prev) => [...prev, r.id]);
       }
     }
@@ -407,9 +407,9 @@ export default function App() {
         {fontStyle}
         <div style={styles.authGrid}>
           <div style={styles.heroSide}>
-            <div style={styles.tag}>TAMIL NADU • 38 DISTRICTS</div>
+            <div style={styles.tag}>TAMIL NADU ï¿½ 38 DISTRICTS</div>
             <h1 className="hero-font" style={styles.heroTitle}>
-              VÉLAN <span style={{ color: "#fb923c", fontStyle: "italic" }}>MOBILITY</span>
+              Vï¿½LAN <span style={{ color: "#fb923c", fontStyle: "italic" }}>MOBILITY</span>
             </h1>
             <p style={styles.heroDesc}>
               Tamil Nadu vehicle rental & fleet operations with auto hours/days billing, UPI QR checkout, and smart reminders.
@@ -453,7 +453,7 @@ export default function App() {
       {fontStyle}
       <nav style={styles.nav}>
         <h1 className="hero-font" style={styles.brand}>
-          VÉLAN <span style={{ color: "#fb923c", fontStyle: "italic" }}>MOBILITY</span>
+          Vï¿½LAN <span style={{ color: "#fb923c", fontStyle: "italic" }}>MOBILITY</span>
         </h1>
         <div style={{ display: "flex", gap: "8px", alignItems: "center", flexWrap: "wrap" }}>
           <button onClick={() => setShowIntro(true)} style={{ ...styles.navBtn, border: "1px solid rgba(251,146,60,0.4)", fontSize: "12px" }}>
@@ -464,7 +464,7 @@ export default function App() {
           </button>
           <button onClick={() => setTab("bookings")} style={{ ...styles.navBtn, ...(tab === "bookings" ? styles.navBtnActive : {}) }}>
             {isAdmin ? "User Bookings" : "My Bookings"} ({bookings.length})
-            {totalReminders > 0 ? ` • ${totalReminders}!` : ""}
+            {totalReminders > 0 ? ` ï¿½ ${totalReminders}!` : ""}
           </button>
           {isAdmin && (
             <button onClick={() => setTab("admin")} style={{ ...styles.navBtn, ...(tab === "admin" ? styles.navBtnActive : {}) }}>
@@ -536,9 +536,9 @@ export default function App() {
           <>
             <div style={styles.headerRow}>
               <div>
-                <h2 className="hero-font" style={styles.heading}>VÉLAN MOBILITY Fleet</h2>
+                <h2 className="hero-font" style={styles.heading}>Vï¿½LAN MOBILITY Fleet</h2>
                 <p style={{ margin: "2px 0 0 0", fontSize: "12px", color: "#57534e" }}>
-                  Tamil Nadu rental network • 38 districts selectable • Auto hours/days & live reminders
+                  Tamil Nadu rental network ï¿½ 38 districts selectable ï¿½ Auto hours/days & live reminders
                 </p>
               </div>
               <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", alignItems: "center" }}>
@@ -570,7 +570,7 @@ export default function App() {
                           <h3 style={styles.cardTitle}>{v.name}</h3>
                           <span style={{ ...styles.badge, background: statusBg, color: statusColor }}>{statusLabel}</span>
                         </div>
-                        <p style={styles.meta}>{v.type} • {v.fuel} • <b>{v.location}</b></p>
+                        <p style={styles.meta}>{v.type} ï¿½ {v.fuel} ï¿½ <b>{v.location}</b></p>
                       </div>
                       <div style={styles.cardFooter}>
                         <span style={styles.price}>?{v.pricePerDay}<span style={{ fontSize: "12px", fontWeight: "normal", color: "#78716c" }}>/day</span></span>
@@ -602,14 +602,14 @@ export default function App() {
                   <div key={b.id} style={styles.bookingCard}>
                     <div>
                       <h3 style={{ margin: 0, fontSize: "17px" }}>
-                        {b.vehicleName} <span style={{ fontWeight: "normal", fontSize: "13px", color: "#78716c" }}>({b.days} day/s{b.hours ? ` • ${b.hours} hrs` : ""})</span>
+                        {b.vehicleName} <span style={{ fontWeight: "normal", fontSize: "13px", color: "#78716c" }}>({b.days} day/s{b.hours ? ` ï¿½ ${b.hours} hrs` : ""})</span>
                       </h3>
                       <p style={{ margin: "6px 0", fontSize: "14px", color: "#57534e" }}>
-                        {isAdmin ? `Customer: ${b.customerName} (${b.userEmail}) • ` : ""}
-                        {b.location} • Pickup: {b.pickupDate} • OTP: <b>{b.otp}</b>
+                        {isAdmin ? `Customer: ${b.customerName} (${b.userEmail}) ï¿½ ` : ""}
+                        {b.location} ï¿½ Pickup: {b.pickupDate} ï¿½ OTP: <b>{b.otp}</b>
                       </p>
                       <p style={{ margin: 0, fontSize: "14px", fontWeight: "700", color: "#c2410c" }}>
-                        Cost: ?{b.totalAmount} • {b.paymentStatus || "Paid (Demo)"} ({b.paymentMethod || "UPI"})
+                        Cost: ?{b.totalAmount} ï¿½ {b.paymentStatus || "Paid (Demo)"} ({b.paymentMethod || "UPI"})
                       </p>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
@@ -657,7 +657,7 @@ export default function App() {
                   <div key={v.id} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "8px", paddingBottom: "8px", borderBottom: "1px solid #ede6da" }}>
                     <div>
                       <div style={{ fontWeight: "700", fontSize: "14px" }}>{v.name}</div>
-                      <div style={{ fontSize: "12px", color: "#78716c" }}>{v.location} • {v.type} • ?{v.pricePerDay}/day</div>
+                      <div style={{ fontSize: "12px", color: "#78716c" }}>{v.location} ï¿½ {v.type} ï¿½ ?{v.pricePerDay}/day</div>
                     </div>
                     <div style={{ display: "flex", gap: "6px" }}>
                       <button onClick={() => handleToggleMaintenance(v.id)} style={styles.cancelBtn}>{v.maintenance ? "Activate" : "Service"}</button>
@@ -676,7 +676,7 @@ export default function App() {
           <div style={styles.modal}>
             <h3 className="hero-font" style={{ margin: "0 0 4px 0", fontSize: "26px" }}>Book {selected.name}</h3>
             <p style={{ margin: "0 0 12px 0", fontSize: "13px", color: "#78716c" }}>
-              {selected.location} • ?{selected.pricePerDay}/day + 18% GST • Code: <b>FIRST10</b>
+              {selected.location} ï¿½ ?{selected.pricePerDay}/day + 18% GST ï¿½ Code: <b>FIRST10</b>
             </p>
             <form onSubmit={handleConfirmBookingWithPayment} style={{ display: "flex", flexDirection: "column", gap: "9px" }}>
               <input required placeholder="Your Name" style={styles.input} value={form.customerName} onChange={(e) => setForm({ ...form, customerName: e.target.value })} />
@@ -752,8 +752,8 @@ export default function App() {
               </div>
 
               <div style={styles.estimateBox}>
-                Auto: <b>{liveDur.days} day(s)</b> ({liveDur.hours} hrs) • Base: ?{estBase}
-                {estDiscount > 0 ? ` • Discount: -?${estDiscount}` : ""} • Total: <b>?{estTotal}</b>
+                Auto: <b>{liveDur.days} day(s)</b> ({liveDur.hours} hrs) ï¿½ Base: ?{estBase}
+                {estDiscount > 0 ? ` ï¿½ Discount: -?${estDiscount}` : ""} ï¿½ Total: <b>?{estTotal}</b>
               </div>
 
               <div style={{ display: "flex", justifyContent: "flex-end", gap: "8px", marginTop: "4px" }}>
@@ -772,14 +772,14 @@ export default function App() {
       {invoiceBooking && (
         <div style={styles.modalOverlay}>
           <div style={styles.modal}>
-            <h3 className="hero-font" style={{ margin: "0 0 4px 0", fontSize: "26px" }}>VÉLAN MOBILITY Invoice</h3>
-            <p style={{ margin: "0 0 12px 0", fontSize: "12px", color: "#78716c" }}>Booking #{invoiceBooking.id} • {invoiceBooking.status}</p>
+            <h3 className="hero-font" style={{ margin: "0 0 4px 0", fontSize: "26px" }}>Vï¿½LAN MOBILITY Invoice</h3>
+            <p style={{ margin: "0 0 12px 0", fontSize: "12px", color: "#78716c" }}>Booking #{invoiceBooking.id} ï¿½ {invoiceBooking.status}</p>
             <div style={{ fontSize: "14px", lineHeight: 1.8 }}>
               <div><b>Customer:</b> {invoiceBooking.customerName}</div>
               <div><b>Vehicle:</b> {invoiceBooking.vehicleName} ({invoiceBooking.location})</div>
               <div><b>Pickup:</b> {invoiceBooking.pickupDate} ({invoiceBooking.days} day/s, {invoiceBooking.hours} hrs)</div>
               <div><b>OTP:</b> {invoiceBooking.otp}</div>
-              <div><b>Payment:</b> {invoiceBooking.paymentStatus || "Paid (Demo)"} • {invoiceBooking.paymentMethod || "UPI"}</div>
+              <div><b>Payment:</b> {invoiceBooking.paymentStatus || "Paid (Demo)"} ï¿½ {invoiceBooking.paymentMethod || "UPI"}</div>
               <div><b>Txn Ref:</b> {invoiceBooking.paymentRef || "DEMO-TXN"}</div>
               <hr style={{ border: "none", borderTop: "1px solid #e7e5e4", margin: "8px 0" }} />
               <div>Base Rent: ?{invoiceBooking.basePrice}</div>
