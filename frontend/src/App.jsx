@@ -1,4 +1,4 @@
-﻿import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import BikeIntro3D from "./BikeIntro3D";
  const API = "https://xxxx.loca.lt/api";
 
