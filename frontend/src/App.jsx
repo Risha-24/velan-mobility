@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useState } from "react";
+﻿import { useEffect, useMemo, useState } from "react";
 import BikeIntro3D from "./BikeIntro3D";
-const API = "http://192.168.1.15:5000/api";
+ const API = "https://xxxx.loca.lt/api";
 
 const toLocalInput = (offsetHours = 0) => {
   const d = new Date(Date.now() + offsetHours * 3600 * 1000);
