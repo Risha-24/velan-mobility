@@ -1,0 +1,393 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Fleet Admin",
+      "email": "admin@driveeasy.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Karthik",
+      "email": "user@driveeasy.com",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": 1,
+      "name": "Royal Enfield Classic 350",
+      "type": "Bike",
+      "fuel": "Petrol",
+      "pricePerDay": 900,
+      "location": "Chennai",
+      "available": false,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=500"
+    },
+    {
+      "id": 2,
+      "name": "Honda Activa 6G",
+      "type": "Scooter",
+      "fuel": "Petrol",
+      "pricePerDay": 450,
+      "location": "Coimbatore",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=500"
+    },
+    {
+      "id": 3,
+      "name": "Hyundai i20 Sportz",
+      "type": "Car",
+      "fuel": "Petrol",
+      "pricePerDay": 2200,
+      "location": "Chennai",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=500"
+    },
+    {
+      "id": 4,
+      "name": "Tata Nexon EV",
+      "type": "Car",
+      "fuel": "EV",
+      "pricePerDay": 2800,
+      "location": "Madurai",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=500"
+    },
+    {
+      "id": 5,
+      "name": "KTM Duke 250",
+      "type": "Bike",
+      "fuel": "Petrol",
+      "pricePerDay": 1100,
+      "location": "Tiruchirappalli",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1558980664-10e7170b5df9?w=500"
+    },
+    {
+      "id": 6,
+      "name": "Mahindra Thar RWD",
+      "type": "Car",
+      "fuel": "Diesel",
+      "pricePerDay": 3600,
+      "location": "Chengalpattu",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500"
+    },
+    {
+      "id": 7,
+      "name": "TVS iQube Electric",
+      "type": "Scooter",
+      "fuel": "EV",
+      "pricePerDay": 550,
+      "location": "Salem",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=500"
+    },
+    {
+      "id": 8,
+      "name": "Yamaha MT-15 V2",
+      "type": "Bike",
+      "fuel": "Petrol",
+      "pricePerDay": 950,
+      "location": "Coimbatore",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=500"
+    },
+    {
+      "id": 9,
+      "name": "Maruti Brezza ZXi",
+      "type": "Car",
+      "fuel": "Petrol",
+      "pricePerDay": 2400,
+      "location": "Madurai",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=500"
+    },
+    {
+      "id": 10,
+      "name": "Toyota Innova Crysta",
+      "type": "Car",
+      "fuel": "Diesel",
+      "pricePerDay": 3900,
+      "location": "Tirunelveli",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500"
+    },
+    {
+      "id": 11,
+      "name": "Ather 450X Gen 3",
+      "type": "Scooter",
+      "fuel": "EV",
+      "pricePerDay": 650,
+      "location": "Krishnagiri",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=500"
+    },
+    {
+      "id": 12,
+      "name": "Bajaj Pulsar NS200",
+      "type": "Bike",
+      "fuel": "Petrol",
+      "pricePerDay": 800,
+      "location": "Erode",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1558980664-10e7170b5df9?w=500"
+    },
+    {
+      "id": 13,
+      "name": "Kia Seltos HTX",
+      "type": "Car",
+      "fuel": "Diesel",
+      "pricePerDay": 2700,
+      "location": "Vellore",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=500"
+    },
+    {
+      "id": 14,
+      "name": "Suzuki Access 125",
+      "type": "Scooter",
+      "fuel": "Petrol",
+      "pricePerDay": 480,
+      "location": "Thanjavur",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=500"
+    },
+    {
+      "id": 15,
+      "name": "Royal Enfield Himalayan 450",
+      "type": "Bike",
+      "fuel": "Petrol",
+      "pricePerDay": 1350,
+      "location": "Nilgiris",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=500"
+    },
+    {
+      "id": 16,
+      "name": "Honda City ZX",
+      "type": "Car",
+      "fuel": "Petrol",
+      "pricePerDay": 2500,
+      "location": "Tiruppur",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500"
+    },
+    {
+      "id": 17,
+      "name": "Ola S1 Pro",
+      "type": "Scooter",
+      "fuel": "EV",
+      "pricePerDay": 520,
+      "location": "Tiruchirappalli",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=500"
+    },
+    {
+      "id": 18,
+      "name": "TVS Apache RTR 160",
+      "type": "Bike",
+      "fuel": "Petrol",
+      "pricePerDay": 700,
+      "location": "Kanniyakumari",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1558980664-10e7170b5df9?w=500"
+    },
+    {
+      "id": 19,
+      "name": "MG Hector Sharp",
+      "type": "Car",
+      "fuel": "Petrol",
+      "pricePerDay": 3100,
+      "location": "Salem",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=500"
+    },
+    {
+      "id": 20,
+      "name": "Mahindra XUV700 AX5",
+      "type": "Car",
+      "fuel": "Diesel",
+      "pricePerDay": 3800,
+      "location": "Coimbatore",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500"
+    },
+    {
+      "id": 21,
+      "name": "Hero Splendor Plus",
+      "type": "Bike",
+      "fuel": "Petrol",
+      "pricePerDay": 420,
+      "location": "Thanjavur",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=500"
+    },
+    {
+      "id": 22,
+      "name": "TVS Jupiter 125",
+      "type": "Scooter",
+      "fuel": "Petrol",
+      "pricePerDay": 460,
+      "location": "Cuddalore",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=500"
+    },
+    {
+      "id": 23,
+      "name": "Hyundai Creta SX",
+      "type": "Car",
+      "fuel": "Petrol",
+      "pricePerDay": 2900,
+      "location": "Ranipet",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=500"
+    },
+    {
+      "id": 24,
+      "name": "Revolt RV400",
+      "type": "Bike",
+      "fuel": "EV",
+      "pricePerDay": 650,
+      "location": "Tirunelveli",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1558980664-10e7170b5df9?w=500"
+    },
+    {
+      "id": 25,
+      "name": "Skoda Slavia 1.0",
+      "type": "Car",
+      "fuel": "Petrol",
+      "pricePerDay": 2600,
+      "location": "Karur",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=500"
+    },
+    {
+      "id": 26,
+      "name": "Mahindra Scorpio-N",
+      "type": "Car",
+      "fuel": "Diesel",
+      "pricePerDay": 3500,
+      "location": "Dindigul",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500"
+    },
+    {
+      "id": 27,
+      "name": "Bajaj Chetak EV",
+      "type": "Scooter",
+      "fuel": "EV",
+      "pricePerDay": 540,
+      "location": "Namakkal",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=500"
+    },
+    {
+      "id": 28,
+      "name": "Royal Enfield Meteor 350",
+      "type": "Bike",
+      "fuel": "Petrol",
+      "pricePerDay": 980,
+      "location": "Tiruvannamalai",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=500"
+    },
+    {
+      "id": 29,
+      "name": "Tata Tiago EV",
+      "type": "Car",
+      "fuel": "EV",
+      "pricePerDay": 1600,
+      "location": "Thoothukudi",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=500"
+    },
+    {
+      "id": 30,
+      "name": "Maruti Grand Vitara",
+      "type": "Car",
+      "fuel": "Petrol",
+      "pricePerDay": 2750,
+      "location": "Virudhunagar",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=500"
+    },
+    {
+      "id": 31,
+      "name": "Honda Unicorn",
+      "type": "Bike",
+      "fuel": "Petrol",
+      "pricePerDay": 580,
+      "location": "Pudukkottai",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1558980664-10e7170b5df9?w=500"
+    },
+    {
+      "id": 32,
+      "name": "Renault Kiger RXZ",
+      "type": "Car",
+      "fuel": "Petrol",
+      "pricePerDay": 1850,
+      "location": "Theni",
+      "available": true,
+      "maintenance": false,
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1798017926970,
+      "vehicleId": 1,
+      "vehicleName": "Royal Enfield Classic 350",
+      "location": "Chennai",
+      "customerName": "Karthik",
+      "userEmail": "user@driveeasy.com",
+      "dlNumber": "4546",
+      "pickupDate": "2026-12-23T16:55",
+      "days": 1,
+      "basePrice": 900,
+      "promoCode": "FIRST10",
+      "discount": 90,
+      "gst": 146,
+      "totalAmount": 956,
+      "otp": 5582,
+      "status": "Active",
+      "createdAt": "2026-12-23T09:25:26.970Z"
+    }
+  ]
+}
